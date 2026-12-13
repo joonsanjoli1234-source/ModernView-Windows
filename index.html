@@ -1,0 +1,246 @@
+# ModernView-Windows
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ModernView Windows | Fresno CA</title>
+<meta name="description" content="ModernView Windows - Professional window installation service in Fresno, California. Contact us today.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#17263c;line-height:1.6}
+:root{--navy:#071d3b;--blue:#0878df;--gold:#d9ad62;--light:#f2f7fc}
+.container{width:90%;max-width:1200px;margin:auto}
+a{text-decoration:none}
+.top{background:var(--navy);color:white;padding:10px 0;font-size:14px}
+.top .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 15px #0000000c}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:23px;font-weight:800;color:var(--navy);line-height:1.1}
+.logo span{color:var(--blue)}
+.logo small{display:block;font-size:10px;letter-spacing:4px;color:#77869a}
+nav{display:flex;gap:27px}
+nav a{color:var(--navy);font-size:14px;font-weight:bold}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-block;padding:14px 24px;background:var(--blue);color:white;border-radius:5px;font-weight:bold;transition:.2s}
+.btn:hover{background:var(--navy);transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.hero{background:var(--navy);color:white;position:relative;overflow:hidden}
+.hero-grid{min-height:590px;display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:35px;padding:55px 0}
+.hero h1{font-size:clamp(42px,5vw,65px);line-height:1.08;margin:18px 0;letter-spacing:-1px}
+.hero h1 span{color:#70baff}
+.hero p{font-size:18px;color:#d4e1f1;max-width:520px}
+.tag{color:var(--gold);font-weight:bold;letter-spacing:3px;font-size:12px;text-transform:uppercase}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.hero-image{position:relative}
+.hero-image img{width:100%;height:440px;object-fit:cover;border-radius:7px;border:5px solid #ffffff20}
+.image-label{position:absolute;bottom:20px;left:-20px;background:white;color:var(--navy);padding:18px 25px;font-weight:bold;box-shadow:0 10px 30px #0003}
+.image-label small{display:block;color:#718096;font-weight:normal}
+.section{padding:85px 0}
+.heading{text-align:center;max-width:700px;margin:0 auto 45px}
+.heading .tag{color:var(--blue)}
+.heading h2{font-size:39px;color:var(--navy);line-height:1.2;margin:12px 0}
+.heading p{color:#718096}
+.services{background:var(--light)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;padding:30px;border-radius:7px;border:1px solid #e1eaf3;transition:.25s}
+.card:hover{transform:translateY(-7px);box-shadow:0 15px 35px #071d3b14}
+.icon{width:55px;height:55px;background:#e8f3ff;color:var(--blue);display:grid;place-items:center;font-size:27px;border-radius:7px;margin-bottom:20px}
+.card h3{color:var(--navy);font-size:20px;margin-bottom:10px}
+.card p{color:#718096;font-size:14px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-image img{width:100%;height:420px;object-fit:cover;border-radius:7px}
+.about-text h2{font-size:40px;color:var(--navy);line-height:1.2;margin:14px 0}
+.about-text p{color:#718096;margin-bottom:17px}
+.points{list-style:none;margin:22px 0}
+.points li{margin:12px 0;color:var(--navy);font-weight:bold}
+.points li:before{content:"✓";color:var(--blue);margin-right:12px}
+.gallery{background:var(--light)}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.photos img{width:100%;height:245px;object-fit:cover;border-radius:6px;transition:.3s}
+.photos img:hover{transform:scale(1.02)}
+.callout{background:linear-gradient(110deg,#0878df,#071d3b);color:white;padding:65px 0}
+.callout .container{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
+.callout h2{font-size:32px}
+.callout p{color:#d6e8fa}
+.contact{background:#f5f8fc}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-box{background:white;padding:32px;border-radius:7px;border:1px solid #e3eaf2}
+.contact-box h3{color:var(--navy);font-size:23px;margin-bottom:20px}
+.contact-box p{margin:17px 0;color:#718096}
+.contact-box strong{color:var(--navy)}
+footer{background:#06162d;color:#cbd9e9;padding:35px 0;font-size:14px}
+footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+footer a{color:white}
+.menu{display:none;background:white;border:1px solid #ddd;padding:8px 12px;font-size:22px}
+
+@media(max-width:850px){
+ .hero-grid,.about-grid{grid-template-columns:1fr}
+ .cards{grid-template-columns:repeat(2,1fr)}
+ nav{gap:13px}
+}
+@media(max-width:650px){
+ .nav{height:70px}
+ .menu{display:block}
+ nav{display:none;position:absolute;top:70px;left:0;width:100%;background:white;padding:20px;flex-direction:column}
+ nav.open{display:flex}
+ .nav>.btn{display:none}
+ .hero-grid{padding:50px 0}
+ .hero-image img{height:280px}
+ .image-label{left:10px}
+ .cards,.photos,.contact-grid{grid-template-columns:1fr}
+ .section{padding:60px 0}
+ .heading h2,.about-text h2{font-size:31px}
+ .photos img{height:240px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="top">
+ <div class="container">
+  <span>Professional Window Installation | Fresno, CA</span>
+  <span>Call: <a href="tel:+18446093419">1-844-609-3419</a></span>
+ </div>
+</div>
+
+<header>
+ <div class="container nav">
+  <a class="logo" href="#home">Modern<span>View</span><small>WINDOWS</small></a>
+  <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <nav>
+   <a href="#home">Home</a>
+   <a href="#about">About</a>
+   <a href="#services">Services</a>
+   <a href="#gallery">Gallery</a>
+   <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn" href="tel:+18446093419">☎ Call Now</a>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="tag">A New Perspective</div>
+   <h1>Beautiful Windows.<br><span>Modern Living.</span></h1>
+   <p>Discover professional window installation services with ModernView Windows in Fresno, California. Let's talk about your next window project.</p>
+   <div class="actions">
+    <a class="btn gold" href="tel:+18446093419">Call 1-844-609-3419</a>
+    <a class="btn" href="#contact">Contact Us</a>
+   </div>
+  </div>
+  <div class="hero-image">
+   <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=90" alt="Luxury modern home with large windows">
+   <div class="image-label">MODERNVIEW WINDOWS<small>Window Installation · Fresno, CA</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="section services" id="services">
+ <div class="container">
+  <div class="heading">
+   <div class="tag">Our Expertise</div>
+   <h2>Window Solutions</h2>
+   <p>Professional window installation services for properties in Fresno and surrounding areas. Contact us to discuss your project requirements.</p>
+  </div>
+  <div class="cards">
+   <div class="card"><div class="icon">▣</div><h3>Window Installation</h3><p>Discuss your window installation project with our business.</p></div>
+   <div class="card"><div class="icon">⌂</div><h3>Residential Projects</h3><p>Window installation enquiries for residential properties.</p></div>
+   <div class="card"><div class="icon">▥</div><h3>Commercial Projects</h3><p>Ask us about window installation for commercial properties.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="container about-grid">
+  <div class="about-image">
+   <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=90" alt="Bright modern interior">
+  </div>
+  <div class="about-text">
+   <div class="tag">About ModernView</div>
+   <h2>A Fresh Look Starts With The Right Windows.</h2>
+   <p>ModernView Windows is a window installation service based in Fresno County, California.</p>
+   <p>We welcome enquiries about window installation projects. Get in touch to discuss your property and what you are looking for.</p>
+   <ul class="points">
+    <li>Window Installation Service</li>
+    <li>Residential Project Enquiries</li>
+    <li>Commercial Project Enquiries</li>
+    <li>Based in Fresno, California</li>
+   </ul>
+   <a class="btn" href="#contact">Talk To Our Team</a>
+  </div>
+ </div>
+</section>
+
+<section class="section gallery" id="gallery">
+ <div class="container">
+  <div class="heading">
+   <div class="tag">Visual Inspiration</div>
+   <h2>Modern Spaces & Windows</h2>
+   <p>Explore architectural and interior inspiration for your next project.</p>
+  </div>
+  <div class="photos">
+   <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Bright modern living room">
+   <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Modern house exterior">
+   <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85" alt="Contemporary interior">
+  </div>
+ </div>
+</section>
+
+<section class="callout">
+ <div class="container">
+  <div>
+   <h2>Ready To Discuss Your Project?</h2>
+   <p>Contact ModernView Windows in Fresno, California.</p>
+  </div>
+  <a class="btn gold" href="tel:+18446093419">☎ 1-844-609-3419</a>
+ </div>
+</section>
+
+<section class="section contact" id="contact">
+ <div class="container">
+  <div class="heading">
+   <div class="tag">Get In Touch</div>
+   <h2>Contact ModernView Windows</h2>
+   <p>We look forward to hearing about your window project.</p>
+  </div>
+  <div class="contact-grid">
+   <div class="contact-box">
+    <h3>Business Information</h3>
+    <p><strong>Business:</strong><br>ModernView Windows</p>
+    <p><strong>Phone:</strong><br><a href="tel:+18446093419">1-844-609-3419</a></p>
+    <p><strong>Address:</strong><br>1425 W Keats Ave, Fresno, CA 93711</p>
+    <p><strong>Hours:</strong><br>Open 24 Hours (as listed on Google)</p>
+   </div>
+   <div class="contact-box">
+    <h3>Visit Our Location</h3>
+    <p>1425 W Keats Ave<br>Fresno, CA 93711</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=1425+W+Keats+Ave%2C+Fresno%2C+CA+93711">View Google Maps</a>
+    <p>Call us to discuss your window installation enquiry.</p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <span>© <span id="year"></span> ModernView Windows. All Rights Reserved.</span>
+  <span>Fresno, California | <a href="tel:+18446093419">1-844-609-3419</a></span>
+ </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+document.querySelectorAll("nav a").forEach(function(link){
+ link.addEventListener("click",function(){
+  document.querySelector("nav").classList.remove("open");
+ });
+});
+</script>
+</body>
+</html>
